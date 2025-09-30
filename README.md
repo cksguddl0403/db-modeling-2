@@ -20,3 +20,5 @@
 - [공통 코드 vs 애플리케이션 ENUM 1](https://app.notion.com/p/cksguddl0403/vs-ENUM-1-373fd55ecc788001a8d1c546475f8022?source=copy_link)
 - [공통 코드 vs 애플리케이션 ENUM 2](https://app.notion.com/p/cksguddl0403/vs-ENUM-2-373fd55ecc7880b38a88f482662b1ba3?source=copy_link)
 - [공통 코드 vs 애플리케이션 ENUM 3](https://app.notion.com/p/cksguddl0403/vs-ENUM-3-373fd55ecc788065be65fa2d0737c392?source=copy_link)
+- [공통 코드 설계와 비즈니스 설계의 차이](https://app.notion.com/p/cksguddl0403/373fd55ecc788076a5c3f560827e9d9a?source=copy_link)
+
