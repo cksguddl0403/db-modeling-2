@@ -14,3 +14,4 @@
 - [공통 코드 테이블 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc7880b1824af6dc3bfc3f98?source=copy_link)
 - [공통 코드를 더 범용성있게 - 그룹화 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc78800d8f52f93515076011?source=copy_link)
 - [공통 코드와 추가 속성](https://app.notion.com/p/cksguddl0403/373fd55ecc788011b529e0174a5e6fea?source=copy_link)
+- [공통 코드의 단점](https://app.notion.com/p/cksguddl0403/373fd55ecc7880dcb242d2fcdbe28818?source=copy_link)
