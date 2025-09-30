@@ -12,3 +12,4 @@
 ### [2️⃣ 섹션 2 - 공통 코드 설계](https://app.notion.com/p/cksguddl0403/Database-01_-35afd55ecc78809e85bfca7f8abfe7b7?source=copy_link)
 - [공통 코드가 필요한 이유](https://app.notion.com/p/cksguddl0403/373fd55ecc7880b296cdd1999edaa6eb?source=copy_link)
 - [공통 코드 테이블 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc7880b1824af6dc3bfc3f98?source=copy_link)
+- [공통 코드를 더 범용성있게 - 그룹화 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc78800d8f52f93515076011?source=copy_link)
