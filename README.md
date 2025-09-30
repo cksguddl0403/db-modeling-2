@@ -16,3 +16,4 @@
 - [공통 코드와 추가 속성](https://app.notion.com/p/cksguddl0403/373fd55ecc788011b529e0174a5e6fea?source=copy_link)
 - [공통 코드의 단점](https://app.notion.com/p/cksguddl0403/373fd55ecc7880dcb242d2fcdbe28818?source=copy_link)
 - [공통 코드의 단점 해결 방안 1](https://app.notion.com/p/cksguddl0403/1-373fd55ecc788053962cdddb3f7e21c5?source=copy_link)
+- [공통 코드의 단점 해결 방안 2](https://app.notion.com/p/cksguddl0403/2-373fd55ecc7880d88e0fdc5a40117d98?source=copy_link)
