@@ -28,3 +28,4 @@
 ### [3️⃣ 섹션 3 - 계층 구조 설계](https://app.notion.com/p/cksguddl0403/Database-02_-35afd55ecc788039baaef358e561d20d?source=copy_link)
 
 - [계층 구조 설계가 필요한 이유](https://app.notion.com/p/cksguddl0403/373fd55ecc788075b8b9c8721046ef3c?source=copy_link)
+- [인접 리스트 모델](https://app.notion.com/p/cksguddl0403/373fd55ecc78800da748db840e13ce25?source=copy_link)
