@@ -22,3 +22,9 @@
 - [공통 코드 vs 애플리케이션 ENUM 3](https://app.notion.com/p/cksguddl0403/vs-ENUM-3-373fd55ecc788065be65fa2d0737c392?source=copy_link)
 - [공통 코드 설계와 비즈니스 설계의 차이](https://app.notion.com/p/cksguddl0403/373fd55ecc788076a5c3f560827e9d9a?source=copy_link)
 
+
+---
+
+### [3️⃣ 섹션 3 - 계층 구조 설계](https://app.notion.com/p/cksguddl0403/Database-02_-35afd55ecc788039baaef358e561d20d?source=copy_link)
+
+- [계층 구조 설계가 필요한 이유](https://app.notion.com/p/cksguddl0403/373fd55ecc788075b8b9c8721046ef3c?source=copy_link)
