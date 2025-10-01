@@ -33,3 +33,5 @@
 - [CTE와 재귀 쿼리 1](https://app.notion.com/p/cksguddl0403/CTE-1-373fd55ecc7880a7842bdd5efd240898?source=copy_link)
 - [CTE와 재귀 쿼리 2](https://app.notion.com/p/cksguddl0403/CTE-2-373fd55ecc788005aaebe5b3bcebcc62?source=copy_link)
 - [폐쇄 테이블 모델 1](https://app.notion.com/p/cksguddl0403/1-373fd55ecc7880868bc1c6c0323eab2a?source=copy_link)
+- [폐쇄 테이블 모델 2](https://app.notion.com/p/cksguddl0403/2-373fd55ecc78801f8c43eec9880fdf5f?source=copy_link)
+
