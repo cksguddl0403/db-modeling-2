@@ -30,3 +30,4 @@
 - [계층 구조 설계가 필요한 이유](https://app.notion.com/p/cksguddl0403/373fd55ecc788075b8b9c8721046ef3c?source=copy_link)
 - [인접 리스트 모델](https://app.notion.com/p/cksguddl0403/373fd55ecc78800da748db840e13ce25?source=copy_link)
 - [계층 구조 조회의 어려움](https://app.notion.com/p/cksguddl0403/373fd55ecc788065b2dece7ae945745e?source=copy_link)
+- [CTE와 재귀 쿼리 1](https://app.notion.com/p/cksguddl0403/CTE-1-373fd55ecc7880a7842bdd5efd240898?source=copy_link)
