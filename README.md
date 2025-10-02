@@ -41,3 +41,4 @@
 ### [4️⃣ 섹션 4 - 데이터 변경 이력 설계1](https://app.notion.com/p/cksguddl0403/Database-03_-1-35afd55ecc7880f4ace4de7f344f3b1c?source=copy_link)
 
 - [데이터 변경 이력 설계가 필요한 이유](https://app.notion.com/p/cksguddl0403/373fd55ecc7880309f14f32b3a365ae2?source=copy_link)
+- [변경 추적 컬럼 - 기본](https://app.notion.com/p/cksguddl0403/373fd55ecc788084a88de5c8a54397cf?source=copy_link)
