@@ -42,3 +42,4 @@
 
 - [데이터 변경 이력 설계가 필요한 이유](https://app.notion.com/p/cksguddl0403/373fd55ecc7880309f14f32b3a365ae2?source=copy_link)
 - [변경 추적 컬럼 - 기본](https://app.notion.com/p/cksguddl0403/373fd55ecc788084a88de5c8a54397cf?source=copy_link)
+- [변경 추적 컬럼 - 변경 사유](https://app.notion.com/p/cksguddl0403/373fd55ecc7880928fd4d6c5287cdbfd?source=copy_link)
