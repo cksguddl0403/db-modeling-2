@@ -35,3 +35,9 @@
 - [폐쇄 테이블 모델 1](https://app.notion.com/p/cksguddl0403/1-373fd55ecc7880868bc1c6c0323eab2a?source=copy_link)
 - [폐쇄 테이블 모델 2](https://app.notion.com/p/cksguddl0403/2-373fd55ecc78801f8c43eec9880fdf5f?source=copy_link)
 
+
+---
+
+### [4️⃣ 섹션 4 - 데이터 변경 이력 설계1](https://app.notion.com/p/cksguddl0403/Database-03_-1-35afd55ecc7880f4ace4de7f344f3b1c?source=copy_link)
+
+- [데이터 변경 이력 설계가 필요한 이유](https://app.notion.com/p/cksguddl0403/373fd55ecc7880309f14f32b3a365ae2?source=copy_link)
