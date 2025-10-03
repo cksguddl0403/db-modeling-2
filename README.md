@@ -45,3 +45,9 @@
 - [변경 추적 컬럼 - 변경 사유](https://app.notion.com/p/cksguddl0403/373fd55ecc7880928fd4d6c5287cdbfd?source=copy_link)
 - [변경 추적 컬럼 - 감사 컬럼](https://app.notion.com/p/cksguddl0403/Audit-373fd55ecc7880d1a383c3250cb21280?source=copy_link)
 
+
+---
+
+### [5️⃣ 섹션 5 - 데이터 변경 이력 설계2](https://app.notion.com/p/cksguddl0403/Database-04_-2-35afd55ecc7880e88df8f7c62aa3dbd8?source=copy_link)
+
+- [컬럼에 이전 값 보관 방식](https://app.notion.com/p/cksguddl0403/373fd55ecc7880bcabbacc426d9c56a5?source=copy_link)
