@@ -51,3 +51,4 @@
 ### [5️⃣ 섹션 5 - 데이터 변경 이력 설계2](https://app.notion.com/p/cksguddl0403/Database-04_-2-35afd55ecc7880e88df8f7c62aa3dbd8?source=copy_link)
 
 - [컬럼에 이전 값 보관 방식](https://app.notion.com/p/cksguddl0403/373fd55ecc7880bcabbacc426d9c56a5?source=copy_link)
+- [현재 테이블로 이력 관리 - 시작](https://app.notion.com/p/cksguddl0403/373fd55ecc7880b0935ceb75c142c4c8?source=copy_link)
