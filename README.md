@@ -60,3 +60,5 @@
 - [전체 행 스냅샷 이력 테이블 - 유효 기간](https://app.notion.com/p/cksguddl0403/373fd55ecc7880ea803ce063a44c0e52?source=copy_link)
 - [전체 행 스냅샷 이력 테이블 - 한계](https://app.notion.com/p/cksguddl0403/373fd55ecc78804ea80fd98b88cc2f46?source=copy_link)
 - [컬럼 단위 변경 로그 테이블](https://app.notion.com/p/cksguddl0403/373fd55ecc7880b6a4bbc9882cd8ab28?source=copy_link)
+- [공통 이력 테이블](https://app.notion.com/p/cksguddl0403/373fd55ecc788075a6c3ff448916efa8?source=copy_link)
+
