@@ -54,3 +54,4 @@
 - [현재 테이블로 이력 관리 - 시작](https://app.notion.com/p/cksguddl0403/373fd55ecc7880b0935ceb75c142c4c8?source=copy_link)
 - [현재 테이블로 이력 관리 - 단점 1](https://app.notion.com/p/cksguddl0403/1-373fd55ecc7880ea95d8f7dc30f91a59?source=copy_link)
 - [현재 테이블로 이력 관리 - 단점 2](https://app.notion.com/p/cksguddl0403/2-373fd55ecc78808db4b2f72bba328336?source=copy_link)
+- [현재 테이블로 이력 관리 - 유효 기간](https://app.notion.com/p/cksguddl0403/373fd55ecc78804cafdceb486f9ae3f7?source=copy_link)
