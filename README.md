@@ -57,3 +57,4 @@
 - [현재 테이블로 이력 관리 - 유효 기간](https://app.notion.com/p/cksguddl0403/373fd55ecc78804cafdceb486f9ae3f7?source=copy_link)
 - [전체 행 스냅샷 이력 테이블 - 시작](https://app.notion.com/p/cksguddl0403/373fd55ecc7880bab3feef6b6393cba3?source=copy_link)
 - [전체 행 스냅샷 이력 테이블 - 주의점](https://app.notion.com/p/cksguddl0403/373fd55ecc7880e7a477fb0e8891a969?source=copy_link)
+- [전체 행 스냅샷 이력 테이블 - 유효 기간](https://app.notion.com/p/cksguddl0403/373fd55ecc7880ea803ce063a44c0e52?source=copy_link)
