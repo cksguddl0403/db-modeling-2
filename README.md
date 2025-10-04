@@ -69,3 +69,4 @@
 
 - [SOFT DELETE가 필요한 이유](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-373fd55ecc788039b1f5c3432c6d9971?source=copy_link)
 - [SOFT DELETE - is_deleted 컬럼 방식](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-is_deleted-373fd55ecc788056afebebb9eb55961c?source=copy_link)
+- [SOFT DELETE - deleted_at 컬럼 방식 1](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-deleted_at-1-373fd55ecc788049a127ed43c3fa6176?source=copy_link)
