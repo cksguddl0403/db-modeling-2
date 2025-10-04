@@ -68,3 +68,4 @@
 ### [6️⃣ 섹션 6 - SOFT DELETE](https://app.notion.com/p/cksguddl0403/Database-05_SOFT-DELETE-35afd55ecc78802cbcd9e559f43cf0ff?source=copy_link)
 
 - [SOFT DELETE가 필요한 이유](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-373fd55ecc788039b1f5c3432c6d9971?source=copy_link)
+- [SOFT DELETE - is_deleted 컬럼 방식](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-is_deleted-373fd55ecc788056afebebb9eb55961c?source=copy_link)
