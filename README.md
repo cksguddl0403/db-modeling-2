@@ -74,3 +74,5 @@
 - [SOFT DELETE vs HARD DELETE](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-vs-HARD-DELETED-373fd55ecc7880478b97e87969b4d3b3?source=copy_link)
 - [SOFT vs HARD vs STATUS](https://app.notion.com/p/cksguddl0403/SOFT-vs-HARD-vs-STATUS-373fd55ecc7880fd914dfc4dc7c897c2?source=copy_link)
 - [SOFT DELETE와 이력 테이블](https://app.notion.com/p/cksguddl0403/SOFT-DELETED-373fd55ecc78806190b8da9e5759f571?source=copy_link)
+- [SOFT DELETE와 인덱스 설계](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-373fd55ecc7880d5aa40df80128c8431?source=copy_link)
+
