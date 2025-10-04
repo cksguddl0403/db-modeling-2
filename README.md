@@ -62,3 +62,9 @@
 - [컬럼 단위 변경 로그 테이블](https://app.notion.com/p/cksguddl0403/373fd55ecc7880b6a4bbc9882cd8ab28?source=copy_link)
 - [공통 이력 테이블](https://app.notion.com/p/cksguddl0403/373fd55ecc788075a6c3ff448916efa8?source=copy_link)
 
+
+---
+
+### [6️⃣ 섹션 6 - SOFT DELETE](https://app.notion.com/p/cksguddl0403/Database-05_SOFT-DELETE-35afd55ecc78802cbcd9e559f43cf0ff?source=copy_link)
+
+- [SOFT DELETE가 필요한 이유](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-373fd55ecc788039b1f5c3432c6d9971?source=copy_link)
