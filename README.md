@@ -73,3 +73,4 @@
 - [SOFT DELETE - deleted_at 컬럼 방식 2](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-deleted_at-2-373fd55ecc788032b0e2f8c0a068f6fc?source=copy_link)
 - [SOFT DELETE vs HARD DELETE](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-vs-HARD-DELETED-373fd55ecc7880478b97e87969b4d3b3?source=copy_link)
 - [SOFT vs HARD vs STATUS](https://app.notion.com/p/cksguddl0403/SOFT-vs-HARD-vs-STATUS-373fd55ecc7880fd914dfc4dc7c897c2?source=copy_link)
+- [SOFT DELETE와 이력 테이블](https://app.notion.com/p/cksguddl0403/SOFT-DELETED-373fd55ecc78806190b8da9e5759f571?source=copy_link)
