@@ -82,3 +82,4 @@
 ### [7️⃣ 섹션 7 - 통계 테이블 설계](https://app.notion.com/p/cksguddl0403/Database-06_-35afd55ecc7880d2be97e677cf6b5f75?source=copy_link)
 
 - [통계 데이터와 성능 문제](https://app.notion.com/p/cksguddl0403/373fd55ecc7880abb750ff701f9c9d59?source=copy_link)
+- [통계 테이블 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc7880058467d1287ca6220f?source=copy_link)
