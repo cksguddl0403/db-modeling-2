@@ -76,3 +76,9 @@
 - [SOFT DELETE와 이력 테이블](https://app.notion.com/p/cksguddl0403/SOFT-DELETED-373fd55ecc78806190b8da9e5759f571?source=copy_link)
 - [SOFT DELETE와 인덱스 설계](https://app.notion.com/p/cksguddl0403/SOFT-DELETE-373fd55ecc7880d5aa40df80128c8431?source=copy_link)
 
+
+---
+
+### [7️⃣ 섹션 7 - 통계 테이블 설계](https://app.notion.com/p/cksguddl0403/Database-06_-35afd55ecc7880d2be97e677cf6b5f75?source=copy_link)
+
+- [통계 데이터와 성능 문제](https://app.notion.com/p/cksguddl0403/373fd55ecc7880abb750ff701f9c9d59?source=copy_link)
