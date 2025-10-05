@@ -87,3 +87,5 @@
 - [실시간 통계와 하이브리드 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc78804e916edf5c19bec234?source=copy_link)
 - [멱등성 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc7880b491afc091dbcc5f78?source=copy_link)
 - [마이크로 배치](https://app.notion.com/p/cksguddl0403/373fd55ecc7880588c82e7f870119678?source=copy_link)
+- [UPSERT 최적화](https://app.notion.com/p/cksguddl0403/UPSERT-373fd55ecc7880839257dba65df7afa3?source=copy_link)
+
