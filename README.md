@@ -84,3 +84,4 @@
 - [통계 데이터와 성능 문제](https://app.notion.com/p/cksguddl0403/373fd55ecc7880abb750ff701f9c9d59?source=copy_link)
 - [통계 테이블 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc7880058467d1287ca6220f?source=copy_link)
 - [주간, 월간 통계의 효율적인 처리](https://app.notion.com/p/cksguddl0403/373fd55ecc7880db80fec369b039a8ee?source=copy_link)
+- [실시간 통계와 하이브리드 설계](https://app.notion.com/p/cksguddl0403/373fd55ecc78804e916edf5c19bec234?source=copy_link)
