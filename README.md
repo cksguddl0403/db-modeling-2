@@ -95,3 +95,4 @@
 ### [8️⃣ 섹션 8 - 상속 관계 설계](https://app.notion.com/p/cksguddl0403/Database-07_-35afd55ecc7880f68d33c658ce30a5e5?source=copy_link)
 
 - [상속 관계 설계 - 문제 상황](https://app.notion.com/p/cksguddl0403/380fd55ecc78806faf26c7574e947fdf?source=copy_link)
+- [구현 클래스마다 테이블 전략](https://app.notion.com/p/cksguddl0403/380fd55ecc78800c978dd30281e23c0b?source=copy_link)
