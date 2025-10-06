@@ -97,3 +97,4 @@
 - [상속 관계 설계 - 문제 상황](https://app.notion.com/p/cksguddl0403/380fd55ecc78806faf26c7574e947fdf?source=copy_link)
 - [구현 클래스마다 테이블 전략](https://app.notion.com/p/cksguddl0403/380fd55ecc78800c978dd30281e23c0b?source=copy_link)
 - [구현 클래스마다 테이블 전략의 장단점](https://app.notion.com/p/cksguddl0403/380fd55ecc7880a59caacc3eda75a973?source=copy_link)
+- [단일 테이블 전략](https://app.notion.com/p/cksguddl0403/380fd55ecc788009b9dbc0fc8c0ead29?source=copy_link)
