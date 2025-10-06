@@ -100,3 +100,5 @@
 - [단일 테이블 전략](https://app.notion.com/p/cksguddl0403/380fd55ecc788009b9dbc0fc8c0ead29?source=copy_link)
 - [단일 테이블 전략의 장단점](https://app.notion.com/p/cksguddl0403/380fd55ecc788070958febe27b90b21b?source=copy_link)
 - [조인 전략](https://app.notion.com/p/cksguddl0403/380fd55ecc78807fa219cd09c0ec112f?source=copy_link)
+- [조인 전략의 장단점](https://app.notion.com/p/cksguddl0403/380fd55ecc788098a10debf5d3159118?source=copy_link)
+
