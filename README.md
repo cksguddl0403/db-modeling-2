@@ -89,3 +89,9 @@
 - [마이크로 배치](https://app.notion.com/p/cksguddl0403/373fd55ecc7880588c82e7f870119678?source=copy_link)
 - [UPSERT 최적화](https://app.notion.com/p/cksguddl0403/UPSERT-373fd55ecc7880839257dba65df7afa3?source=copy_link)
 
+
+---
+
+### [8️⃣ 섹션 8 - 상속 관계 설계](https://app.notion.com/p/cksguddl0403/Database-07_-35afd55ecc7880f68d33c658ce30a5e5?source=copy_link)
+
+- [상속 관계 설계 - 문제 상황](https://app.notion.com/p/cksguddl0403/380fd55ecc78806faf26c7574e947fdf?source=copy_link)
