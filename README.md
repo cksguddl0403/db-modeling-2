@@ -110,3 +110,4 @@
 - [EAV 설계 - 기존 방식의 한계와 새로운 접근법](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc78803ca07bf17c25b471dc?source=copy_link)
 - [EAV 패턴 소개](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc7880f99dd4e605af7734ca?source=copy_link)
 - [EAV 실습 - 쇼핑몰 상품 속성 관리](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc788051aca3d3c3919968bd?source=copy_link)
+- [EAV 패턴 개선 - 속성 정의 테이블](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc7880b98942ca3e7cc0a93e?source=copy_link)
