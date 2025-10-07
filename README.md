@@ -102,3 +102,9 @@
 - [조인 전략](https://app.notion.com/p/cksguddl0403/380fd55ecc78807fa219cd09c0ec112f?source=copy_link)
 - [조인 전략의 장단점](https://app.notion.com/p/cksguddl0403/380fd55ecc788098a10debf5d3159118?source=copy_link)
 
+
+---
+
+### [9️⃣ 섹션 9 - 동적 설계 - EAV](https://app.notion.com/p/cksguddl0403/Database-08_-EAV-35afd55ecc78807f8615c9d1b56871ac?source=copy_link)
+
+- [EAV 설계 - 기존 방식의 한계와 새로운 접근법](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc78803ca07bf17c25b471dc?source=copy_link)
