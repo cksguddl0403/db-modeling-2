@@ -108,3 +108,4 @@
 ### [9️⃣ 섹션 9 - 동적 설계 - EAV](https://app.notion.com/p/cksguddl0403/Database-08_-EAV-35afd55ecc78807f8615c9d1b56871ac?source=copy_link)
 
 - [EAV 설계 - 기존 방식의 한계와 새로운 접근법](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc78803ca07bf17c25b471dc?source=copy_link)
+- [EAV 패턴 소개](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc7880f99dd4e605af7734ca?source=copy_link)
