@@ -124,3 +124,4 @@
 - [MySQL에서 JSON 사용하기 1](https://app.notion.com/p/cksguddl0403/MySQL-JSON-1-380fd55ecc788028b2e9f74d1c034ae5?source=copy_link)
 - [MySQL에서 JSON 사용하기 2](https://app.notion.com/p/cksguddl0403/MySQL-JSON-2-380fd55ecc7880c2a50aebe45b663387?source=copy_link)
 - [JSON 활용 - 다양한 실무 사례 1](https://app.notion.com/p/cksguddl0403/JSON-1-380fd55ecc7880e4bd56fee334c523dd?source=copy_link)
+- [JSON 활용 - 다양한 실무 사례 2](https://app.notion.com/p/cksguddl0403/JSON-2-380fd55ecc7880d1b76fefbdd3df0fbd?source=copy_link)
