@@ -114,3 +114,9 @@
 - [EAV의 장단점과 사용 시 주의사항](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc7880e787c7e9b1207153dc?source=copy_link)
 - [EAV 실무 활용 사례](https://app.notion.com/p/cksguddl0403/EAV-380fd55ecc7880da9e15c120b26d7da3?source=copy_link)
 
+
+---
+
+### [🔟 섹션 10 - JSON 설계](https://app.notion.com/p/cksguddl0403/Database-09_JSON-35afd55ecc7880bdb2b7db6516e43b7d?source=copy_link)
+
+- [EAV의 한계와 JSON의 필요성](https://app.notion.com/p/cksguddl0403/EAV-JSON-380fd55ecc788093a85fef8229fc522a?source=copy_link)
