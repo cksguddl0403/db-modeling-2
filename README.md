@@ -121,3 +121,4 @@
 
 - [EAV의 한계와 JSON의 필요성](https://app.notion.com/p/cksguddl0403/EAV-JSON-380fd55ecc788093a85fef8229fc522a?source=copy_link)
 - [JSON 문법](https://app.notion.com/p/cksguddl0403/JSON-380fd55ecc7880bc994ed73ecba8019a?source=copy_link)
+- [MySQL에서 JSON 사용하기 1](https://app.notion.com/p/cksguddl0403/MySQL-JSON-1-380fd55ecc788028b2e9f74d1c034ae5?source=copy_link)
