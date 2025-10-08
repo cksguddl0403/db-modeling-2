@@ -128,3 +128,4 @@
 - [JSON 인덱스와 성능 최적화 1](https://app.notion.com/p/cksguddl0403/JSON-1-380fd55ecc788067b4fcd01391e787da?source=copy_link)
 - [JSON 인덱스와 성능 최적화 2](https://app.notion.com/p/cksguddl0403/JSON-2-380fd55ecc7880eb9f51c69ae543ca58?source=copy_link)
 - [JSON 설계의 장단점과 한계](https://app.notion.com/p/cksguddl0403/JSON-380fd55ecc7880cabbb9e9d5ee7b5e91?source=copy_link)
+- [JSON 사용 가이드라인](https://app.notion.com/p/cksguddl0403/JSON-380fd55ecc7880a1b564edee88b6e974?source=copy_link)
