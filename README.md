@@ -120,3 +120,4 @@
 ### [🔟 섹션 10 - JSON 설계](https://app.notion.com/p/cksguddl0403/Database-09_JSON-35afd55ecc7880bdb2b7db6516e43b7d?source=copy_link)
 
 - [EAV의 한계와 JSON의 필요성](https://app.notion.com/p/cksguddl0403/EAV-JSON-380fd55ecc788093a85fef8229fc522a?source=copy_link)
+- [JSON 문법](https://app.notion.com/p/cksguddl0403/JSON-380fd55ecc7880bc994ed73ecba8019a?source=copy_link)
